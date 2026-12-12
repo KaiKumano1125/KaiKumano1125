@@ -11,7 +11,6 @@ Here are some ideas to get you started:
 (you found the source. congrats. the capybara is still the main character.)
 -->
 
-### hi, let's dive into the new thing together
 
 <img alt="Screen reader users: this is not a hologram. It is a capybara stepping off a wooden board and doing a full cannonball into a small pool. Peer review pending." src="./capybara.gif" width="100%">
 
