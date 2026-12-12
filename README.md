@@ -11,7 +11,7 @@ Here are some ideas to get you started:
 (you found the source. congrats. the capybara is still the main character.)
 -->
 
-### hi, let's dive into the new thing together 🌊
+### hi, let's dive into the new thing together
 
 i do computer-generated holography. here is a live demo of my latest hologram reconstruction:
 
