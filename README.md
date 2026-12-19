@@ -1,15 +1,4 @@
-<!--
-**KaiKumano1125/KaiKumano1125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 💬 Ask me about ...
-- ⚡ Fun fact: ...
-
-(you found the source. congrats. the capybara is still the main character.)
--->
 
 
 <img alt="Screen reader users: this is not a hologram. It is a capybara stepping off a wooden board and doing a full cannonball into a small pool. Peer review pending." src="./capybara.gif" width="100%">
